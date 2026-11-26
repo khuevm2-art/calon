@@ -1,0 +1,6 @@
+{
+  "name": "Cá Lớn Nuốt Cá Bé — Ocean Frenzy",
+  "description": "Trò chơi arcade dưới đại dương theo phong cách Feeding Frenzy: ăn cá nhỏ để tiến hóa, né tránh cá mập, thu thập ngọc trai và kích hoạt chuỗi Frenzy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
